@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 11/16~11/22",
+        "summary": "【每周违规账号公示】 11/16~11/22",
+        "postId": 11418,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-30 05:27:30",
+        "displayTime": "2026-11-25 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11418"
+    },
+    {
         "title": "PUBG 幻想联赛：PGC 2026",
         "summary": "PUBG 幻想联赛：PGC 2026",
         "postId": 11425,
@@ -124,20 +136,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/orzNnIKE.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/orzNnIKE_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11336"
-    },
-    {
-        "title": "2026年11月商店公告",
-        "summary": "欢迎收看2026年的第11份商店公告。 ",
-        "postId": 11306,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-03 04:00:50",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/lPemTU3f.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/lPemTU3f_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11306"
     }
 ]
