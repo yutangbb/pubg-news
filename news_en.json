@@ -1,5 +1,59 @@
 [
     {
+        "title": "Map Service Report - Update 44.2",
+        "summary": "",
+        "postId": 11421,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-23 07:32:57",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/RMRyRkwH.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/RMRyRkwH_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11421"
+    },
+    {
+        "title": "December Store Update 2026 ",
+        "summary": "",
+        "postId": 11420,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-23 07:32:09",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/QHBX6k9y.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/QHBX6k9y_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11420"
+    },
+    {
+        "title": "Patch Notes - Update 44.2",
+        "summary": " Introducing Update 44.2: Discover all the latest features and improvements!",
+        "postId": 11419,
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-23 07:31:40",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/5Fcr9wZV.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/5Fcr9wZV_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11419"
+    },
+    {
+        "title": "THE SQUAD feat. IVE",
+        "summary": "",
+        "postId": 11404,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-17 01:15:49",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11404"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/16~11/22)",
         "summary": "",
         "postId": 11418,
@@ -77,60 +131,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/mjU7BfnM.png",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/mjU7BfnM_thumb.png",
         "newsUrl": "https://pubg.com/en/news/11402"
-    },
-    {
-        "title": "PUBG UNITED 2026: Together Again in Istanbul",
-        "summary": "From December 11 to 13, 2026, PUBG UNITED returns to İstanbul, Türkiye, bringing fans from around the world together once again.",
-        "postId": 11396,
-        "category": "notice",
-        "labels": [
-            "label_esports"
-        ],
-        "createdAt": "2026-11-15 06:48:10",
-        "displayTime": "2026-11-15 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261115/uzlKlU6X.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261115/uzlKlU6X_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11396"
-    },
-    {
-        "title": "PUBG Global Championship 2026: Tournament Details",
-        "summary": "From December 1 to 13, 32 teams that have taken different paths to reach this stage will face off in the ultimate battle for the world championship title.\n\n",
-        "postId": 11391,
-        "category": "notice",
-        "labels": [
-            "label_esports"
-        ],
-        "createdAt": "2026-11-12 05:05:33",
-        "displayTime": "2026-11-12 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261112/ccOAAnZ3.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261112/ccOAAnZ3_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11391"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/02~11/08) ",
-        "summary": "",
-        "postId": 11382,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-09 06:13:42",
-        "displayTime": "2026-11-11 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261109/MUyfoSmX.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261109/MUyfoSmX_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11382"
-    },
-    {
-        "title": "[Dev Letter] Anti-Cheat Update - Combating Cheat Distribution and Ban Evasion",
-        "summary": "",
-        "postId": 11346,
-        "category": "dev_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-10-27 09:22:00",
-        "displayTime": "2026-11-05 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261027/j54HW3w4.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261027/j54HW3w4_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11346"
     }
 ]

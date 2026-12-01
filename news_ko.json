@@ -1,5 +1,59 @@
 [
     {
+        "title": "맵 서비스 리포트 - 업데이트 44.2",
+        "summary": "",
+        "postId": 11421,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-30 11:05:11",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uw9XCYOf.png",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uw9XCYOf_thumb.png",
+        "newsUrl": "https://pubg.com/ko/news/11421"
+    },
+    {
+        "title": "2026년 12월 상점 안내",
+        "summary": "2026년 12월 상점 안내에 오신 것을 환영합니다!",
+        "postId": 11420,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-30 10:40:03",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uTSJsvVn.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uTSJsvVn_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11420"
+    },
+    {
+        "title": "패치 노트 - 업데이트 44.2",
+        "summary": "업데이트 44.2에서 신규 기능 및 개선 사항을 만나보세요.",
+        "postId": 11419,
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-30 11:24:48",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11419"
+    },
+    {
+        "title": "THE SQUAD feat. IVE",
+        "summary": "",
+        "postId": 11404,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-23 11:23:54",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/Wf1lppU8.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/Wf1lppU8_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11404"
+    },
+    {
         "title": "PUBG 오리지널 머치 FIRST DROP",
         "summary": "",
         "postId": 11423,
@@ -79,62 +133,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/ovAk7WAE.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/ovAk7WAE_thumb.jpg",
         "newsUrl": "https://pubg.com/ko/news/11401"
-    },
-    {
-        "title": "PUBG 치키너즈 2기 크리에이터 모집 안내",
-        "summary": "",
-        "postId": 11397,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-16 03:09:38",
-        "displayTime": "2026-11-16 03:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn.webp",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn_thumb.webp",
-        "newsUrl": "https://pubg.com/ko/news/11397"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/02~11/08)",
-        "summary": "",
-        "postId": 11382,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-11 03:27:48",
-        "displayTime": "2026-11-11 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/SmZElkcN.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/SmZElkcN_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11382"
-    },
-    {
-        "title": "[개발일지] 불법 프로그램 유통 및 제재 우회 대응 현황",
-        "summary": "",
-        "postId": 11346,
-        "category": "dev_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-10-29 09:11:42",
-        "displayTime": "2026-11-05 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261029/ttqqDuWU.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261029/ttqqDuWU_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11346"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (10/26~11/01)",
-        "summary": "",
-        "postId": 11359,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-04 03:21:52",
-        "displayTime": "2026-11-04 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/G2Xo7CmV.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/G2Xo7CmV_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11359"
     }
 ]

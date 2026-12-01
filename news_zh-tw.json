@@ -1,5 +1,47 @@
 [
     {
+        "title": "2026 年 12 月商店更新",
+        "summary": "歡迎來到 2026 年的第十二次商店更新！",
+        "postId": 11420,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-30 07:14:01",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/iEejP461.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/iEejP461_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11420"
+    },
+    {
+        "title": "更新項目 - 版本 44.2",
+        "summary": "為您介紹版本 44.2，探索所有最新功能與改進！",
+        "postId": 11419,
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-01 03:00:51",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/fX7RWsOr.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/fX7RWsOr_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11419"
+    },
+    {
+        "title": "THE SQUAD feat. IVE",
+        "summary": "",
+        "postId": 11404,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-30 07:58:18",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/sjm2B5aq.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/sjm2B5aq_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11404"
+    },
+    {
         "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (11/16~11/22)",
         "summary": "",
         "postId": 11418,
@@ -91,50 +133,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/gkJxMkKw.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/gkJxMkKw_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11359"
-    },
-    {
-        "title": "更新項目 - 版本 44.1",
-        "summary": "為您介紹版本 44.1，探索所有最新功能與改進！",
-        "postId": 11338,
-        "category": "patch_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-02 08:03:15",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/rw8oAhVj.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/rw8oAhVj_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11338"
-    },
-    {
-        "title": "地圖營運報告 - 版本 44.1",
-        "summary": "",
-        "postId": 11336,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-02 02:27:50",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/VKb8SgcW.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/VKb8SgcW_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11336"
-    },
-    {
-        "title": "2026 年 11 月商店更新",
-        "summary": "歡迎來到 2026 年的第十一次商店更新！",
-        "postId": 11306,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-02 04:44:29",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/laeq53Rt.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261102/laeq53Rt_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11306"
     }
 ]

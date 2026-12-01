@@ -1,5 +1,59 @@
 [
     {
+        "title": "地图轮换报告 – 44.2",
+        "summary": "地图轮换报告 – 44.2",
+        "postId": 11421,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-01 03:53:24",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/qwLA9xsC.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/qwLA9xsC_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11421"
+    },
+    {
+        "title": "2026年12月商店公告",
+        "summary": "欢迎阅读2026年的第12份商店公告！",
+        "postId": 11420,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-01 03:45:01",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HtFWepG3.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HtFWepG3_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11420"
+    },
+    {
+        "title": "44.2版本更新公告",
+        "summary": "在44.2版本更新中体验新功能和优化内容吧！",
+        "postId": 11419,
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-01 03:39:44",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11419"
+    },
+    {
+        "title": "THE SQUAD feat.IVE",
+        "summary": "THE SQUAD feat.IVE",
+        "postId": 11404,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-01 03:30:26",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11404"
+    },
+    {
         "title": "【每周违规账号公示】 11/16~11/22",
         "summary": "【每周违规账号公示】 11/16~11/22",
         "postId": 11418,
@@ -76,65 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/ynzr1UA2.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/ynzr1UA2_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11346"
-    },
-    {
-        "title": "【每周违规账号公示】 10/26~11/01",
-        "summary": "【每周违规账号公示】 10/26~11/01",
-        "postId": 11359,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-05 06:53:25",
-        "displayTime": "2026-11-04 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261105/nwZUAZLN.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261105/nwZUAZLN_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11359"
-    },
-    {
-        "title": "44.1版本更新公告 ",
-        "summary": "在44.1版本更新中体验新功能和优化内容吧！",
-        "postId": 11338,
-        "category": "patch_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-03 03:45:25",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/KfffYfp6.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/KfffYfp6_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11338"
-    },
-    {
-        "title": "[开发者日志] 轻机枪主流玩法轮换结束及后续计划",
-        "summary": "[开发者日志] 轻机枪主流玩法轮换结束及后续计划",
-        "postId": 11337,
-        "category": "dev_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-03 03:56:46",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/4T4eUfKl.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/4T4eUfKl_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11337"
-    },
-    {
-        "title": "地图轮换报告 – 44.1",
-        "summary": "地图轮换报告 – 44.1",
-        "postId": 11336,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-03 03:58:44",
-        "displayTime": "2026-11-03 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/orzNnIKE.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261103/orzNnIKE_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11336"
     }
 ]
