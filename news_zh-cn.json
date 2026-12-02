@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 11/23~11/29",
+        "summary": "【每周违规账号公示】 11/23~11/29",
+        "postId": 11436,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-02 07:46:46",
+        "displayTime": "2026-12-02 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261202/wGdHqGEG.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261202/wGdHqGEG_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11436"
+    },
+    {
         "title": "地图轮换报告 – 44.2",
         "summary": "地图轮换报告 – 44.2",
         "postId": 11421,
@@ -115,20 +127,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/Dgmh3tce.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/Dgmh3tce_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11382"
-    },
-    {
-        "title": "[开发者日志] 反作弊工作进展 - 未授权程序传播与规避封禁整治现状",
-        "summary": "[开发者日志] 反作弊工作进展 - 未授权程序传播与规避封禁整治现状",
-        "postId": 11346,
-        "category": "dev_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-04 09:12:29",
-        "displayTime": "2026-11-05 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/ynzr1UA2.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/ynzr1UA2_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11346"
     }
 ]

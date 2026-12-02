@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29) ",
+        "summary": "",
+        "postId": 11436,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-11-30 06:45:46",
+        "displayTime": "2026-12-02 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/UFjwf1bG.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/UFjwf1bG_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11436"
+    },
+    {
         "title": "Map Service Report - Update 44.2",
         "summary": "",
         "postId": 11421,
@@ -117,19 +129,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/z2nKrdZH.png",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/z2nKrdZH_thumb.png",
         "newsUrl": "https://pubg.com/en/news/11407"
-    },
-    {
-        "title": "PGC 2026 Grand Finals Tickets on Sale",
-        "summary": "PGC 2026 Grand Finals tickets are now on sale! Secure your seat and witness the world championship live in Istanbul, December 11–13!",
-        "postId": 11402,
-        "category": "notice",
-        "labels": [
-            "label_esports"
-        ],
-        "createdAt": "2026-11-16 09:26:43",
-        "displayTime": "2026-11-16 11:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/mjU7BfnM.png",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/mjU7BfnM_thumb.png",
-        "newsUrl": "https://pubg.com/en/news/11402"
     }
 ]

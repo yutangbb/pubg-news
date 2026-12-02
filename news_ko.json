@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/23~11/29)",
+        "summary": "",
+        "postId": 11436,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-01 11:50:10",
+        "displayTime": "2026-12-02 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HcEaqfil.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HcEaqfil_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11436"
+    },
+    {
         "title": "맵 서비스 리포트 - 업데이트 44.2",
         "summary": "",
         "postId": 11421,
@@ -121,17 +133,5 @@
         "imageUrl": "",
         "thumbUrl": "",
         "newsUrl": "https://pubg.com/ko/news/11414"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/09~11/15)",
-        "summary": "",
-        "postId": 11401,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-18 03:17:26",
-        "displayTime": "2026-11-18 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/ovAk7WAE.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/ovAk7WAE_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11401"
     }
 ]

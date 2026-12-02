@@ -27,6 +27,18 @@
         "newsUrl": "https://pubg.com/zh-tw/news/11419"
     },
     {
+        "title": "地圖營運報告 - 版本 44.2",
+        "summary": "",
+        "postId": 11421,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-02 03:09:33",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261202/xPtYtEuP.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261202/xPtYtEuP_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11421"
+    },
+    {
         "title": "THE SQUAD feat. IVE",
         "summary": "",
         "postId": 11404,
@@ -118,20 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/dGw0whvQ.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/dGw0whvQ_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11346"
-    },
-    {
-        "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (10/26~11/01)",
-        "summary": "",
-        "postId": 11359,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-04 02:12:18",
-        "displayTime": "2026-11-04 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/gkJxMkKw.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261104/gkJxMkKw_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11359"
     }
 ]
