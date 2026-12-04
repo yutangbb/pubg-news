@@ -1,5 +1,20 @@
 [
     {
+        "title": "PUBG 11월 콜라보레이션 보상 및 추가 보급 안내",
+        "summary": "",
+        "postId": 11481,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-04 14:02:04",
+        "displayTime": "2026-12-04 15:58:32",
+        "imageUrl": "",
+        "thumbUrl": "",
+        "newsUrl": "https://pubg.com/ko/news/11481"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/23~11/29)",
         "summary": "",
         "postId": 11436,
@@ -118,20 +133,5 @@
         "imageUrl": "",
         "thumbUrl": "",
         "newsUrl": "https://pubg.com/ko/news/11411"
-    },
-    {
-        "title": "PUBG x IVE 콜라보레이션 아이템 모델링 개선 안내",
-        "summary": "",
-        "postId": 11414,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-20 03:01:03",
-        "displayTime": "2026-11-20 07:00:00",
-        "imageUrl": "",
-        "thumbUrl": "",
-        "newsUrl": "https://pubg.com/ko/news/11414"
     }
 ]

@@ -1,5 +1,20 @@
 [
     {
+        "title": "Notice on Rewards for the November Collaboration and Additional Drops ",
+        "summary": "",
+        "postId": 11481,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-04 14:29:26",
+        "displayTime": "2026-12-04 15:58:32",
+        "imageUrl": "",
+        "thumbUrl": "",
+        "newsUrl": "https://pubg.com/en/news/11481"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29) ",
         "summary": "",
         "postId": 11436,
@@ -115,19 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/gU6v9O2j.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/gU6v9O2j_thumb.jpg",
         "newsUrl": "https://pubg.com/en/news/11401"
-    },
-    {
-        "title": "PUBG UNITED 2026 Event Page Now Live",
-        "summary": "The PUBG UNITED 2026 event page is now live, bringing together the global championships of PUBG and PUBG MOBILE in one place.",
-        "postId": 11407,
-        "category": "notice",
-        "labels": [
-            "label_esports"
-        ],
-        "createdAt": "2026-11-17 05:04:31",
-        "displayTime": "2026-11-17 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/z2nKrdZH.png",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/z2nKrdZH_thumb.png",
-        "newsUrl": "https://pubg.com/en/news/11407"
     }
 ]
