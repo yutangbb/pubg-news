@@ -1,5 +1,31 @@
 [
     {
+        "title": "Watch PGC 2026 Grand Finals and Get Drops!",
+        "summary": "",
+        "postId": 11486,
+        "category": "notice",
+        "labels": [
+            "label_esports"
+        ],
+        "createdAt": "2026-12-08 07:33:13",
+        "displayTime": "2026-12-09 09:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261208/NW3zqeaQ.png",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261208/NW3zqeaQ_thumb.png",
+        "newsUrl": "https://pubg.com/en/news/11486"
+    },
+    {
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/06)",
+        "summary": "",
+        "postId": 11488,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-09 04:01:10",
+        "displayTime": "2026-12-09 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261209/luBdCAhJ.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261209/luBdCAhJ_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11488"
+    },
+    {
         "title": "Notice on Rewards for the November Collaboration and Additional Drops ",
         "summary": "",
         "postId": 11481,
@@ -103,32 +129,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/Z0wEYIiP.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/Z0wEYIiP_thumb.jpg",
         "newsUrl": "https://pubg.com/en/news/11425"
-    },
-    {
-        "title": "PUBG x IVE Collaboration Model Improvements",
-        "summary": "",
-        "postId": 11414,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-19 04:20:36",
-        "displayTime": "2026-11-20 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261119/kSc9zZzj.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261119/kSc9zZzj_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11414"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/09~11/15) ",
-        "summary": "",
-        "postId": 11401,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-16 07:02:22",
-        "displayTime": "2026-11-18 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/gU6v9O2j.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/gU6v9O2j_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11401"
     }
 ]
