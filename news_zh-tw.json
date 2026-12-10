@@ -1,5 +1,17 @@
 [
     {
+        "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (11/30~12/06)",
+        "summary": "",
+        "postId": 11488,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-10 07:28:24",
+        "displayTime": "2026-12-09 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261210/cLH6j9hq.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261210/cLH6j9hq_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11488"
+    },
+    {
         "title": "11 月聯名合作商品購買者補償與額外空投獎勵說明",
         "summary": "",
         "postId": 11481,
@@ -118,17 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/iA2iM75z.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/iA2iM75z_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11414"
-    },
-    {
-        "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (11/09~11/15)",
-        "summary": "",
-        "postId": 11401,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-23 03:22:56",
-        "displayTime": "2026-11-18 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/bFELUe5F.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/bFELUe5F_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11401"
     }
 ]

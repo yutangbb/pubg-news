@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 11/30~12/06",
+        "summary": "【每周违规账号公示】 11/30~12/06",
+        "postId": 11488,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-10 03:30:44",
+        "displayTime": "2026-12-09 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261210/LzWDOZrI.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261210/LzWDOZrI_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11488"
+    },
+    {
         "title": "PUBG 11月联动奖励与额外空投（公告已更新)",
         "summary": "",
         "postId": 11481,
@@ -118,17 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/K79rNOyT.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/K79rNOyT_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11414"
-    },
-    {
-        "title": "【每周违规账号公示】 11/09~11/15",
-        "summary": "【每周违规账号公示】 11/09~11/15",
-        "postId": 11401,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-18 07:06:11",
-        "displayTime": "2026-11-18 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/Wum77lZa.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/Wum77lZa_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11401"
     }
 ]
