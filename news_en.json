@@ -1,5 +1,19 @@
 [
     {
+        "title": "2027 PUBG Esports",
+        "summary": "New Competition, New Stories",
+        "postId": 11505,
+        "category": "notice",
+        "labels": [
+            "label_esports"
+        ],
+        "createdAt": "2026-12-13 07:18:52",
+        "displayTime": "2026-12-13 08:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261213/0w4JSQFh.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261213/0w4JSQFh_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11505"
+    },
+    {
         "title": "Watch PGC 2026 Grand Finals and Get Drops!",
         "summary": "",
         "postId": 11486,
@@ -117,17 +131,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/vAqUM9KJ.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/vAqUM9KJ_thumb.jpg",
         "newsUrl": "https://pubg.com/en/news/11418"
-    },
-    {
-        "title": "PUBG Fantasy: PGC 2026",
-        "summary": "PUBG Fantasy: PGC 2026",
-        "postId": 11425,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-24 02:58:23",
-        "displayTime": "2026-11-25 02:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/Z0wEYIiP.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/Z0wEYIiP_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11425"
     }
 ]
