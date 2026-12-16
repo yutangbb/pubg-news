@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 12/07~12/13",
+        "summary": "【每周违规账号公示】 12/07~12/13",
+        "postId": 11506,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-16 09:10:34",
+        "displayTime": "2026-12-16 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261216/bjQZPqGq.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261216/bjQZPqGq_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11506"
+    },
+    {
         "title": "【每周违规账号公示】 11/30~12/06",
         "summary": "【每周违规账号公示】 11/30~12/06",
         "postId": 11488,
@@ -115,20 +127,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/WU87KGP3.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/WU87KGP3_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11425"
-    },
-    {
-        "title": "PUBG x IVE 联动道具建模优化公告",
-        "summary": "PUBG x IVE 联动道具建模优化公告",
-        "postId": 11414,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-20 06:36:07",
-        "displayTime": "2026-11-20 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/K79rNOyT.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/K79rNOyT_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11414"
     }
 ]
