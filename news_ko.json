@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/07~12/13)",
+        "summary": "",
+        "postId": 11506,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-16 05:52:45",
+        "displayTime": "2026-12-16 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261216/6QKV8rsF.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261216/6QKV8rsF_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11506"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/30~12/06)",
         "summary": "",
         "postId": 11488,
@@ -118,17 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/ZNcPdhgK.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/ZNcPdhgK_thumb.jpg",
         "newsUrl": "https://pubg.com/ko/news/11418"
-    },
-    {
-        "title": "PUBG 판타지: PGC 2026",
-        "summary": "",
-        "postId": 11425,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-26 02:28:52",
-        "displayTime": "2026-11-25 02:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261126/6Nr0oSBK.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261126/6Nr0oSBK_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11425"
     }
 ]

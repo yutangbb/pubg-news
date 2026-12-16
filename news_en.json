@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13) ",
+        "summary": "",
+        "postId": 11506,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-14 15:13:10",
+        "displayTime": "2026-12-16 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261214/LCSIqnam.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261214/LCSIqnam_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11506"
+    },
+    {
         "title": "2027 PUBG Esports",
         "summary": "New Competition, New Stories",
         "postId": 11505,
@@ -119,17 +131,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL_thumb.jpg",
         "newsUrl": "https://pubg.com/en/news/11404"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/16~11/22)",
-        "summary": "",
-        "postId": 11418,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-23 06:55:48",
-        "displayTime": "2026-11-25 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/vAqUM9KJ.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/vAqUM9KJ_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11418"
     }
 ]
