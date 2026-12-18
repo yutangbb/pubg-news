@@ -1,5 +1,17 @@
 [
     {
+        "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (12/07~12/13)",
+        "summary": "",
+        "postId": 11506,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-18 03:20:51",
+        "displayTime": "2026-12-16 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261218/PP4Qnc5X.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261218/PP4Qnc5X_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11506"
+    },
+    {
         "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (11/30~12/06)",
         "summary": "",
         "postId": 11488,
@@ -115,20 +127,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/S6MriOxr.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/S6MriOxr_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11425"
-    },
-    {
-        "title": "PUBG × IVE 聯名角色外觀調整公告",
-        "summary": "",
-        "postId": 11414,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-20 06:47:40",
-        "displayTime": "2026-11-20 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/iA2iM75z.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261120/iA2iM75z_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11414"
     }
 ]
