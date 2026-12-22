@@ -1,5 +1,19 @@
 [
     {
+        "title": "PUBG UNITED 2026 胜者预测活动",
+        "summary": "获奖名单公布",
+        "postId": 11542,
+        "category": "notice",
+        "labels": [
+            "label_esports"
+        ],
+        "createdAt": "2026-12-22 06:33:57",
+        "displayTime": "2026-12-22 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261222/7CGlucEC.png",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261222/7CGlucEC_thumb.png",
+        "newsUrl": "https://pubg.com/zh-cn/news/11542"
+    },
+    {
         "title": "【每周违规账号公示】 12/07~12/13",
         "summary": "【每周违规账号公示】 12/07~12/13",
         "postId": 11506,
@@ -115,17 +129,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11418"
-    },
-    {
-        "title": "PUBG 幻想联赛：PGC 2026",
-        "summary": "PUBG 幻想联赛：PGC 2026",
-        "postId": 11425,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-25 02:54:15",
-        "displayTime": "2026-11-25 02:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/WU87KGP3.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/WU87KGP3_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11425"
     }
 ]

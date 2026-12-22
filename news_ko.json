@@ -1,5 +1,19 @@
 [
     {
+        "title": "PUBG UNITED 2026 승자 예측 이벤트 ",
+        "summary": "당첨자 발표 안내",
+        "postId": 11542,
+        "category": "notice",
+        "labels": [
+            "label_esports"
+        ],
+        "createdAt": "2026-12-22 06:31:14",
+        "displayTime": "2026-12-22 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261222/xeoPN55d.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261222/xeoPN55d_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11542"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/07~12/13)",
         "summary": "",
         "postId": 11506,
@@ -118,17 +132,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/G73UPRkn.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261124/G73UPRkn_thumb.jpg",
         "newsUrl": "https://pubg.com/ko/news/11423"
-    },
-    {
-        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (11/16~11/22)",
-        "summary": "",
-        "postId": 11418,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-25 02:57:17",
-        "displayTime": "2026-11-25 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/ZNcPdhgK.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/ZNcPdhgK_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11418"
     }
 ]

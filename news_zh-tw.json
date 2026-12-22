@@ -1,5 +1,19 @@
 [
     {
+        "title": "PUBG UNITED 2026 Winner Prediction Event",
+        "summary": "Winners Announcement",
+        "postId": 11542,
+        "category": "notice",
+        "labels": [
+            "label_esports"
+        ],
+        "createdAt": "2026-12-21 10:11:01",
+        "displayTime": "2026-12-22 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/hqMEU0Z1.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/hqMEU0Z1_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-tw/news/11542"
+    },
+    {
         "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (12/07~12/13)",
         "summary": "",
         "postId": 11506,
@@ -115,17 +129,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/mdX2b6BY.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/mdX2b6BY_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11418"
-    },
-    {
-        "title": "PUBG 夢幻聯賽：PGC 2026",
-        "summary": "",
-        "postId": 11425,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-25 04:54:16",
-        "displayTime": "2026-11-25 02:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/S6MriOxr.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261125/S6MriOxr_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-tw/news/11425"
     }
 ]
