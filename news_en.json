@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20) ",
+        "summary": "",
+        "postId": 11543,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-21 11:37:25",
+        "displayTime": "2026-12-23 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/I2gEgzoJ.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/I2gEgzoJ_thumb.jpg",
+        "newsUrl": "https://pubg.com/en/news/11543"
+    },
+    {
         "title": "PUBG UNITED 2026 Winner Prediction Event",
         "summary": "Winners Announcement",
         "postId": 11542,
@@ -115,20 +127,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/QHBX6k9y.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/QHBX6k9y_thumb.jpg",
         "newsUrl": "https://pubg.com/en/news/11420"
-    },
-    {
-        "title": "Patch Notes - Update 44.2",
-        "summary": " Introducing Update 44.2: Discover all the latest features and improvements!",
-        "postId": 11419,
-        "category": "patch_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-23 07:31:40",
-        "displayTime": "2026-12-01 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/5Fcr9wZV.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/5Fcr9wZV_thumb.jpg",
-        "newsUrl": "https://pubg.com/en/news/11419"
     }
 ]
