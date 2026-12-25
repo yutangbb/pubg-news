@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 12/14~12/20",
+        "summary": "【每周违规账号公示】 12/14~12/20",
+        "postId": 11543,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-25 11:02:53",
+        "displayTime": "2026-12-23 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261225/fK9qQ98r.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261225/fK9qQ98r_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11543"
+    },
+    {
         "title": "PUBG UNITED 2026 胜者预测活动",
         "summary": "获奖名单公布",
         "postId": 11542,
@@ -117,17 +129,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11404"
-    },
-    {
-        "title": "【每周违规账号公示】 11/16~11/22",
-        "summary": "【每周违规账号公示】 11/16~11/22",
-        "postId": 11418,
-        "category": "notice",
-        "labels": [],
-        "createdAt": "2026-11-30 05:27:30",
-        "displayTime": "2026-11-25 07:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/55aBRyVZ_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11418"
     }
 ]
