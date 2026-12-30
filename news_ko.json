@@ -1,5 +1,17 @@
 [
     {
+        "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/21~12/27)",
+        "summary": "",
+        "postId": 11554,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-30 06:03:22",
+        "displayTime": "2026-12-30 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261230/vnqUidff.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261230/vnqUidff_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11554"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/14~12/20)",
         "summary": "",
         "postId": 11543,
@@ -114,20 +126,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l_thumb.jpg",
         "newsUrl": "https://pubg.com/ko/news/11419"
-    },
-    {
-        "title": "THE SQUAD feat. IVE",
-        "summary": "",
-        "postId": 11404,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-23 11:23:54",
-        "displayTime": "2026-12-01 05:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/Wf1lppU8.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/Wf1lppU8_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11404"
     }
 ]
