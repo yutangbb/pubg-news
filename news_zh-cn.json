@@ -1,5 +1,17 @@
 [
     {
+        "title": "【每周违规账号公示】 12/21~12/27",
+        "summary": "【每周违规账号公示】 12/21~12/27",
+        "postId": 11554,
+        "category": "notice",
+        "labels": [],
+        "createdAt": "2026-12-30 09:24:34",
+        "displayTime": "2026-12-30 07:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261230/SQWVb4nv.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261230/SQWVb4nv_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11554"
+    },
+    {
         "title": "【每周违规账号公示】 12/14~12/20",
         "summary": "【每周违规账号公示】 12/14~12/20",
         "postId": 11543,
@@ -114,20 +126,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11419"
-    },
-    {
-        "title": "THE SQUAD feat.IVE",
-        "summary": "THE SQUAD feat.IVE",
-        "postId": 11404,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-12-01 03:30:26",
-        "displayTime": "2026-12-01 05:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11404"
     }
 ]
