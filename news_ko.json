@@ -1,5 +1,20 @@
 [
     {
+        "title": "2026 커튼콜",
+        "summary": "",
+        "postId": 11512,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-21 13:28:55",
+        "displayTime": "2026-12-31 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/n4nLbNCt.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261221/n4nLbNCt_thumb.jpg",
+        "newsUrl": "https://pubg.com/ko/news/11512"
+    },
+    {
         "title": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/21~12/27)",
         "summary": "",
         "postId": 11554,
@@ -111,20 +126,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uTSJsvVn.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/uTSJsvVn_thumb.jpg",
         "newsUrl": "https://pubg.com/ko/news/11420"
-    },
-    {
-        "title": "패치 노트 - 업데이트 44.2",
-        "summary": "업데이트 44.2에서 신규 기능 및 개선 사항을 만나보세요.",
-        "postId": 11419,
-        "category": "patch_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-30 11:24:48",
-        "displayTime": "2026-12-01 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l_thumb.jpg",
-        "newsUrl": "https://pubg.com/ko/news/11419"
     }
 ]

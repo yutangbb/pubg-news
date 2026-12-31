@@ -1,5 +1,20 @@
 [
     {
+        "title": "2026年终谢幕",
+        "summary": "2026年终谢幕",
+        "postId": 11512,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-29 09:17:19",
+        "displayTime": "2026-12-31 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261229/ryvB2WHk.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261229/ryvB2WHk_thumb.jpg",
+        "newsUrl": "https://pubg.com/zh-cn/news/11512"
+    },
+    {
         "title": "【每周违规账号公示】 12/21~12/27",
         "summary": "【每周违规账号公示】 12/21~12/27",
         "postId": 11554,
@@ -111,20 +126,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HtFWepG3.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/HtFWepG3_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11420"
-    },
-    {
-        "title": "44.2版本更新公告",
-        "summary": "在44.2版本更新中体验新功能和优化内容吧！",
-        "postId": 11419,
-        "category": "patch_notes",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-12-01 03:39:44",
-        "displayTime": "2026-12-01 06:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr.jpg",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr_thumb.jpg",
-        "newsUrl": "https://pubg.com/zh-cn/news/11419"
     }
 ]
